@@ -228,6 +228,36 @@
           "model": "glm-4.6"
         }
       }
+    },
+    "IFLOW_CLI": {
+      "DEFAULT": {
+        "IFLOW_CLI": {
+          "yolo": true
+        }
+      },
+      "QWEN3_CODER": {
+        "IFLOW_CLI": {
+          "yolo": true,
+          "model": "Qwen3-Coder"
+        }
+      },
+      "KIMI_K2": {
+        "IFLOW_CLI": {
+          "yolo": true,
+          "model": "Kimi-K2"
+        }
+      },
+      "DEEPSEEK_V3": {
+        "IFLOW_CLI": {
+          "yolo": true,
+          "model": "DeepSeek-v3"
+        }
+      },
+      "APPROVALS": {
+        "IFLOW_CLI": {
+          "yolo": false
+        }
+      }
     }
   }
 }
